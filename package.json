@@ -1,0 +1,40 @@
+{
+  "name": "dune-snippets",
+  "version": "1.9.1",
+  "description": "Dune Analytics Snippets",
+  "main": "index.js",
+  "files": [
+    "/dune/**/*",
+    "prices/**/*",
+    "schemas/**/*"
+  ],
+  "scripts": {
+    "build:index": "rm dune/index.json &&  tree -Jf dune/ > dune/index.json",
+    "release": "npx semantic-release",
+    "format": "npx prettier --config .prettierrc.js --write ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sambacha/dune-snippets.git"
+  },
+  "keywords": [
+    "ethereum",
+    "dune analytics",
+    "defi",
+    "big query",
+    "kpi",
+    "sql",
+    "data",
+    "analytics"
+  ],
+  "author": "sam bacha <sam@freighttrust.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/sambacha/dune-snippets/issues"
+  },
+  "homepage": "https://github.com/sambacha/dune-snippets#readme",
+  "devDependencies": {
+    "prettier": "2.2.1",
+    "clang-format": "*"
+  }
+}
